@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Новые грани</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/gallery.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="/images/лого.png" alt="Логотип Новые грани" class="logo-img">
+                    <span class="logo-text"><a href="/main.html">Новые грани</a></span>
+                </div>
+                <ul class="menu">
+                    <li><a href="/main.html">Главная</a></li>
+                    <li><a href="/page/gallery.html">Галерея</a></li>
+                    <li><a href="/page/news.html">Новости</a></li>
+                    <li><a href="/page/ai-assistant.html">ИИ-помощник</a></li>
+                    <li><a href="/auth/registr.html">Регистрация</a></li>
+                    <li><a href="/auth/login.html">Вход</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="gallery">
+            <div class="container">
+                <h2>Наша галерея</h2>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all" type="button">Все работы</button>
+                    <button class="filter-btn" data-filter="drawing" type="button">Изобразительное искусство</button>
+                    <button class="filter-btn" data-filter="english" type="button">Английский язык</button>
+                    <button class="filter-btn" data-filter="school" type="button">Подготовка к школе</button>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item" data-category="drawing"><img src="/images/2eSlVA1agywxeB1kSY_bBK1GWhDLTKxf4gnMGE7Ghdnw4Khy2ovMNrhneoO-MfUpgXWh5YxWOlh3SkLaKLqSTZrA-768x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/2EXlGLIvNKR2eb4SFcCj5qYHbzgcRh3G79ppPtCayZgFGBCxTBh7LKFlrmlSc74ejFXn1xv4Cxs60Owl9igWlXpP-1024x768.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/4Y_JRVYQwZiApQ6_kUkf9fP2ci4MikevaGxNi4AidIq0_z04XMCHqtXLotgNJEdhuYxBvpFL-KTlK9f3BqKmeSun-1021x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/6017224581.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Развивающие занятия</h3><p>Подготовка к школе</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/6Igw7HAn_YPx8gXIIi7uWLB8nGHDXGKkVbhndhap0eV4yxLtaALMMueFMkPKRcH3TfKO0Yy6bHeG-33uDlfJfGTa-1024x691.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/8uqQ3LpyBD-IDNg6UEFDzzwvTSLrVEwbHICOldLqyT-L7STzilRP4PvTkiCUBwQ4YbhiEVV9YMRLQSGk0OTOyw-V-1024x768.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/8xrHmYsLdNv1wtUWBUN0IDUkE8VgcUvw9HGFSv2gXMZCluqccwD6cIc0pIOT8ePxclJXEQ-DQFA67cv7Dxnmhb8e.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/AFylErgRTz1jq-H0n3Rw0Z1Ou-juaVoDJ795N7t1JcX-ZNXbODbdSuLCAhvb3EYl1P6jIYvp3wutdBBwEz6jbpk3-1024x748.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/c-ZKKDtE5sWSs4UwWYuFCfkkc7tJf4tDrGft9EKrKsLQ4WfCCQG4MnmNk3Niq2tBkKeyWHbcXP9Joi-wxBj_ZUjY.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/c7699318-a341-4453-a057-f71ebefdffc8-1024x765.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/Cw7UVW39E-OsBGL9FVwCo5LUCQmo-59G6OBOIMBfCaXLrNRPcPIL9pVqrMoQ1O94np4TPCd-yhTdKZc_BpSEW8PO-1024x1004.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/dipujmL5KWgut6M73m7Hl6j7b81zPD5AsMeZnom369VrdTRy5pOltwMTJLqO1Y3AdS5HYqUvdBzl2MR_xxaTPCeS-1024x734.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/fg76XBdF30H_iQugqgz40jT4YQ3y8D5peiqKEcjIzW4bUTLMxGFeBtHNiDgcpQSCX4q8PGCy86OSCIYlV48DxF24-1024x768.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/gRBQX-RxRgd5DyBKLtLNX-jo1hd1qOcA-ujKokIapNjF-rFhT4fRYknYahYoyNYdhPP5gXM2IEcPRcTO-tZFxSkJ-768x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/H7y_1MNuZPZXjmLcnn3BkYmOeTtTqxMpirdj6lYo57KNK6JGu2w4ZbOReADYTkg2C1Xbe2hENkxcb6fOdz8pp8c_-1024x758.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/HxfFClBshnd1ta8ss3rmWpnTXTfBCuXs-Tfpy1cbf-KSgtRqGWuwuOp3mbodPy0ejBCoYwv6XcitwLwX10f2fSVa-768x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/i-PgPfaBAlHUFic7uwczRpaVz6K8xG7IIqUHiSIyC0kh6mK85UV7KtI_zv0QRcIkVRHVY8kv3NQiMk5jGCi2MQL0-1024x768.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/kT6TDgGTtXwZkgRQ2uo7dzVxwhNtFVPIM6g8JHR3b6t-HMFDzfXrHOxvo4FUM_U_9o5hKCYSyBnobrnTOwl6nna4.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/L7StvLmdO2qkLXg03AmoD-0sUJ43uwFIQhlibLQXUJabSftbDlrva0U_rXaF4cpu1NbqdcologZS29r22vhfDs4l-1-1024x768.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/LhueeZO9GpF5RX588tbvHElsMFDmIaDS3wCnSdis8U0DMCRrkzA9QKhbWVwmgeIwo39zoxuP9KrKwy3r1ihj2-AS-1024x732.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/Lu6kSJVmwLw_R8sF_xsPlSlfvACEAyIcCpl1tlsRSo4UB1QcWXwKfhGL_T9dlEDSg228rH5Az6PANqTG5gdd_u62-1024x1019.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="english"><img src="/images/mkZ8rsHZMwI8ylKLcaPaB7DOm1i6hyT9MqMl8PWk8HSVyz_bH5Z9Df4f2YbxBH-uMRI3-bt-vAcehNy8RNFU6-IG-1024x576.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Английский язык</h3><p>Занятия с английским</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/oy-66t1n0CnFAc_xfbvneGiHQiyLrSMVukeckb7dRLGvOMT9L0qbh_7X0IfoDna35S6s678xt1FkMP6AYLgwLiOn-768x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/QcNj-A-FF1OIuFwdlRfHvqSiUSEgzKM09hcpHVuPV1iiFcYfNBhh3U9YL_rlIvQWhSSLCcjVcglGeKdwMadzOLdB-991x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/rB_BV4iP-kKywbZh8Ocs6034kUfjqFwmsHzifwoqpJWI5XaWswaSu_upH1JwfxFRuKZdGcOAZ9VcaJ05NWKF5P9o-1024x1003.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/RiUjFMmU39DrDEpBiDNeQoJIMR46Mi-d3JwI-RgSRttuAD15ZdYM57aiilBudCDBSEsqVBiSTafVt7H28RVoXf3F-713x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/RuptcvHpUiCvrWQNG3_9miiRIuxHuCtErXTiJT4MBXrVgWLalaqHqji7gaIuVgEyclJfowcFVzRiGUJ5-TRfaiZ2-1024x768.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/t1NhIsj85CkIzC2dETrEOZtz1lpUxjS0hqFhuFVk1MJDJLtnVWuOH4LZDEBg6ScWe7N9FRs3NMw6nTyuS9HN0tfC.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/wuO3YVrwX_WLXs-EjwdE-ZqW7fkdxjFLuDCc8wLtaIlyAqJzFvPCa59RhLNkbB1qAm7hb_w_M1h_PfLp8HClL3y1-768x1024.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/XBosgU8roFe_hMnTj_YsNzmJS_P5blOTn3eMyHQqKjJt4tdfDnn7Y6nt_jRWv7omaKdTVMlo3dqJZUfFKHFhLTUt-1024x737.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/y8LHxh_U1v4t_fJbyZARWWaazDsdoNJSyfErQX1Qw4Fbho40SLGwT1d6FPtyJhOEkJGePU07RBGBj4BUBbE9Vnaa.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="school"><img src="/images/ZAl74JjaircR_bc-mR2Ss-OXhdvUgl4FehdapA605xtSFZJXJqaFNrgLXSM9IwbWAgad_Q-smo4ftIne4Z8zM3R0.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Подготовка к школе</h3><p>Развивающие занятия</p></div></div>
+                    <div class="gallery-item" data-category="drawing"><img src="/images/ze4J_ANZcu6RmquGrvUR9F4Rj_uvEMVibEMPv2zW-iUKRNiEbYcvkmplfiDXH0-4hhFjvZJReV4nDTUawLQfwRYH-1024x1012.jpg" alt="Занятие"><div class="gallery-overlay"><h3>Творчество без границ</h3><p>Изобразительное искусство</p></div></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="column">
+                <h3>Адрес</h3>
+                <p>Оренбургская область, г. Оренбург,<br>ул. Желябова 25/1</p>
+            </div>
+            <div class="column">
+                <h3>Навигация</h3>
+                <a href="/main.html">Главная</a>
+                <a href="/page/gallery.html">Галерея</a>
+                <a href="/page/news.html">Новости</a>
+                <a href="/page/ai-assistant.html">ИИ-помощник</a>
+            </div>
+            <div class="column">
+                <h3>Контакты</h3>
+                <p>Изобразительное искусство - ...</p>
+                <p>Английский язык - ...</p>
+                <p>Подготовка к школе - ...</p>
+                <p>Логопед - ...</p>
+            </div>
+            <div class="column">
+                <h3>Дополнительно</h3>
+                <a href="https://vk.link/novye_graniy.orenburg">ВКонтакте студии художественного развития</a>
+                <a href="http://novye-grani.ru/">Сайт студии детского развития</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/public-content.js"></script>
+</body>
+</html>

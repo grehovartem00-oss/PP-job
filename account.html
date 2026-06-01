@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — Новые грани</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/account.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="/images/лого.png" alt="Логотип Новые грани" class="logo-img">
+                    <span class="logo-text"><a href="/main.html">Новые грани</a></span>
+                </div>
+                <ul class="menu"></ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="account">
+            <div class="container">
+                <div class="welcome">
+                    <h1>Личный кабинет</h1>
+                    <p id="user-greeting">Загрузка...</p>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="profile" type="button">Мои данные</button>
+                    <button class="tab-btn" data-tab="child" type="button">Ребенок</button>
+                    <button class="tab-btn" data-tab="applications" type="button">Мои заявки</button>
+                </div>
+
+                <section id="tab-profile" class="tab-content">
+                    <h2>Информация о родителе</h2>
+                    <form id="parent-form">
+                        <input type="text" id="fio" placeholder="ФИО" required>
+                        <input type="email" id="email" placeholder="Email">
+                        <input type="tel" id="phone" placeholder="Телефон">
+                        <button type="submit">Сохранить изменения</button>
+                    </form>
+                </section>
+
+                <section id="tab-child" class="tab-content" style="display:none;">
+                    <h2>Информация о ребенке</h2>
+                    <form id="child-form">
+                        <input type="text" id="child-name" placeholder="Имя и фамилия ребенка" required>
+                        <input type="number" id="child-age" placeholder="Возраст" min="1" max="18">
+                        <select id="child-group">
+                            <option value="">Выберите направление</option>
+                            <option value="Изобразительное искусство">Изобразительное искусство</option>
+                            <option value="Английский язык">Английский язык</option>
+                            <option value="Подготовка к школе">Подготовка к школе</option>
+                            <option value="Логопед">Логопед</option>
+                        </select>
+                        <button type="submit">Сохранить данные ребенка</button>
+                    </form>
+                </section>
+
+                <section id="tab-applications" class="tab-content" style="display:none;">
+                    <h2>Новая заявка на занятия</h2>
+                    <form id="application-form">
+                        <select id="service" required>
+                            <option value="">Выберите услугу</option>
+                            <option value="Изобразительное искусство">Изобразительное искусство</option>
+                            <option value="Английский язык">Английский язык</option>
+                            <option value="Подготовка к школе">Подготовка к школе</option>
+                            <option value="Логопед">Логопед</option>
+                        </select>
+                        <textarea id="message" placeholder="Дополнительная информация или пожелания..." rows="4"></textarea>
+                        <button type="submit">Отправить заявку</button>
+                    </form>
+
+                    <h3 style="margin-top: 40px;">Мои заявки</h3>
+                    <div id="applications-list"></div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/account.js"></script>
+</body>
+</html>

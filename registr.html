@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — Новые грани</title>
+    <link rel="stylesheet" href="/styles/registr.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="/images/лого.png" alt="Логотип Новые грани" class="logo-img">
+                    <span class="logo-text"><a href="/main.html">Новые грани</a></span>
+                </div>
+                <ul class="menu">
+                    <li><a href="/main.html">Главная</a></li>
+                    <li><a href="/page/gallery.html">Галерея</a></li>
+                    <li><a href="/page/news.html">Новости</a></li>
+                    <li><a href="/page/ai-assistant.html">ИИ-помощник</a></li>
+                    <li><a href="/auth/registr.html">Регистрация</a></li>
+                    <li><a href="/auth/login.html">Вход</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <form class="registration-card" id="registerForm">
+            <div class="card-title">Регистрация</div>
+            <div class="card-subtitle">Создайте аккаунт</div>
+
+            <div class="input-group">
+                <label for="fio">ФИО</label>
+                <input id="fio" name="fio" type="text" placeholder="ФИО" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="email@example.ru" required>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Номер телефона</label>
+                <input id="phone" name="phone" type="tel" placeholder="+7..." required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Пароль</label>
+                <input id="password" name="password" type="password" placeholder="Минимум 6 символов" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirmPassword">Подтвердить пароль</label>
+                <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Повторите пароль" required>
+            </div>
+
+            <button class="register-btn" type="submit">Зарегистрироваться</button>
+
+            <div class="note">
+                Все поля обязательны<br>
+                Уже есть аккаунт? <a href="/auth/login.html">Войти</a>
+            </div>
+        </form>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <script>
+        document.querySelector('#registerForm').addEventListener('submit', async (event) => {
+            event.preventDefault();
+
+            const formData = new FormData(event.target);
+            const payload = Object.fromEntries(formData.entries());
+
+            try {
+                const response = await fetch('/api/auth/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await response.json();
+
+                if (!response.ok || !data.success) {
+                    alert(data.message || 'Не удалось зарегистрироваться');
+                    return;
+                }
+
+                alert(data.message);
+                window.location.href = '/auth/login.html';
+            } catch (error) {
+                console.error('Register error:', error);
+                alert('Ошибка соединения с сервером');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход — Новые грани</title>
+    <link rel="stylesheet" href="/styles/login.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="/images/лого.png" alt="Логотип Новые грани" class="logo-img">
+                    <span class="logo-text"><a href="/main.html">Новые грани</a></span>
+                </div>
+                <ul class="menu">
+                    <li><a href="/main.html">Главная</a></li>
+                    <li><a href="/page/gallery.html">Галерея</a></li>
+                    <li><a href="/page/news.html">Новости</a></li>
+                    <li><a href="/page/ai-assistant.html">ИИ-помощник</a></li>
+                    <li><a href="/auth/registr.html">Регистрация</a></li>
+                    <li><a href="/auth/login.html">Вход</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <form class="login-card" id="loginForm">
+            <div class="card-title">Вход</div>
+            <div class="card-subtitle">Добро пожаловать</div>
+
+            <div class="input-group">
+                <label for="identifier">Телефон или email</label>
+                <input id="identifier" name="identifier" type="text" placeholder="Введите телефон или email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Пароль</label>
+                <input id="password" name="password" type="password" placeholder="Пароль" required>
+            </div>
+
+            <div class="forgot">
+                <a href="/page/reset-password.html">Забыли пароль?</a>
+            </div>
+
+            <button class="login-btn" type="submit">Войти</button>
+
+            <div class="note">
+                Нет аккаунта? <a href="/auth/registr.html">Зарегистрироваться</a>
+            </div>
+        </form>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <script>
+        document.querySelector('#loginForm').addEventListener('submit', async (event) => {
+            event.preventDefault();
+
+            const payload = {
+                identifier: document.querySelector('#identifier').value.trim(),
+                password: document.querySelector('#password').value
+            };
+
+            try {
+                const response = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await response.json();
+
+                if (!response.ok || !data.success) {
+                    alert(data.message || 'Неверные данные');
+                    return;
+                }
+
+                localStorage.setItem('token', data.token);
+                localStorage.setItem('user', JSON.stringify(data.user));
+                window.location.href = data.user.role === 'admin' ? '/page/admin.html' : '/account.html';
+            } catch (error) {
+                console.error('Login error:', error);
+                alert('Ошибка соединения с сервером');
+            }
+        });
+    </script>
+</body>
+</html>

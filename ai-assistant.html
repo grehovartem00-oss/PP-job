@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИИ-помощник — Новые грани</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/ai-assistant.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="/images/лого.png" alt="Логотип Новые грани" class="logo-img">
+                    <span class="logo-text"><a href="/main.html">Новые грани</a></span>
+                </div>
+                <ul class="menu">
+                    <li><a href="/main.html">Главная</a></li>
+                    <li><a href="/page/gallery.html">Галерея</a></li>
+                    <li><a href="/page/news.html">Новости</a></li>
+                    <li><a href="/page/ai-assistant.html" class="active-link">ИИ-помощник</a></li>
+                    <li><a href="/auth/registr.html">Регистрация</a></li>
+                    <li><a href="/auth/login.html">Вход</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="assistant-page">
+        <section class="assistant-hero">
+            <div class="container assistant-hero__content">
+                <div>
+                    <p class="assistant-kicker">Онлайн-консультант</p>
+                    <h1>ИИ-помощник центра «Новые грани»</h1>
+                    <p>Задайте вопрос о занятиях, стоимости, возрасте ребенка или покупках для первого времени. Помощник сразу посчитает примерную сумму за месяц и подскажет, с чего начать.</p>
+                </div>
+                <div class="assistant-summary" aria-label="Возможности помощника">
+                    <span>Расчет стоимости</span>
+                    <span>Список покупок</span>
+                    <span>Ответы о программах</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="assistant-workspace">
+            <div class="container assistant-grid">
+                <div class="chat-panel">
+                    <div class="chat-header">
+                        <div>
+                            <h2>Чат с помощником</h2>
+                            <p>Отвечает по информации сайта и частым вопросам родителей.</p>
+                        </div>
+                        <span class="status-dot">работает</span>
+                    </div>
+
+                    <div class="quick-questions" aria-label="Быстрые вопросы">
+                        <button type="button" data-question="Сколько будет стоить 8 занятий в месяц?">Стоимость 8 занятий</button>
+                        <button type="button" data-question="Что нужно купить ребенку для первого времени?">Что купить сначала</button>
+                        <button type="button" data-question="Какие занятия есть в центре?">Направления</button>
+                        <button type="button" data-question="С какого возраста можно прийти?">Возраст</button>
+                    </div>
+
+                    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+                    <form class="chat-form" id="chatForm">
+                        <label class="visually-hidden" for="userQuestion">Ваш вопрос</label>
+                        <textarea id="userQuestion" name="question" rows="2" placeholder="Например: рассчитай стоимость 12 занятий в месяц" required></textarea>
+                        <button type="submit">Отправить</button>
+                    </form>
+                </div>
+
+                <aside class="calculator-panel">
+                    <h2>Быстрый расчет</h2>
+                    <p>Выберите направление и количество занятий в месяц.</p>
+
+                    <form id="priceForm" class="price-form">
+                        <label>
+                            Направление
+                            <select id="programSelect">
+                                <option value="art">Изобразительное искусство</option>
+                                <option value="english">Английский язык</option>
+                                <option value="school">Подготовка к школе</option>
+                                <option value="speech">Логопед</option>
+                            </select>
+                        </label>
+                        <label>
+                            Занятий в месяц
+                            <input id="lessonCount" type="number" min="1" max="31" value="8">
+                        </label>
+                        <div class="price-result">
+                            <span>Итого</span>
+                            <strong id="priceResult">0 ₽</strong>
+                        </div>
+                    </form>
+
+                    <div class="starter-list">
+                        <h3>Для первого времени</h3>
+                        <ul>
+                            <li>Сменная обувь и удобная одежда.</li>
+                            <li>Тетрадь или папка для материалов.</li>
+                            <li>Для рисования: альбом, карандаш, ластик, фартук.</li>
+                            <li>Остальное лучше уточнить после пробного занятия.</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="column">
+                <h3>Адрес:</h3>
+                <p>Оренбургская область, г. Оренбург,<br>ул. Желябова 25/1</p>
+            </div>
+            <div class="column">
+                <h3>Навигация</h3>
+                <a href="/main.html">Главная</a>
+                <a href="/page/gallery.html">Галерея</a>
+                <a href="/page/news.html">Новости</a>
+                <a href="/page/ai-assistant.html">ИИ-помощник</a>
+            </div>
+            <div class="column">
+                <h3>Контакты</h3>
+                <p>Изобразительное искусство - ...</p>
+                <p>Английский язык - ...</p>
+                <p>Подготовка к школе - ...</p>
+                <p>Логопед - ...</p>
+            </div>
+            <div class="column">
+                <h3>Доп. информация</h3>
+                <a href="https://vk.link/novye_graniy.orenburg" target="_blank" rel="noreferrer">ВКонтакте студии художественного развития</a>
+                <a href="http://novye-grani.ru/" target="_blank" rel="noreferrer">Сайт студии детского развития</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/ai-assistant.js"></script>
+</body>
+</html>
